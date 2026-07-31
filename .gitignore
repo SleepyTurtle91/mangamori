@@ -1,0 +1,36 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+*.key
+
+# IntelliJ project files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Visual Studio Code
+.vscode/
+
+# Flutter / Dart build artifacts
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+ephemeral/
+
+# Android build artifacts
+apps/mangamori/android/app/debug/
+apps/mangamori/android/app/release/
+apps/mangamori/build/
+
+# Linux build artifacts
+apps/mangamori/build/linux/
